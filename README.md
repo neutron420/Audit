@@ -1,6 +1,4 @@
-# StackAudit
-
-![StackAudit Logo](./public/logo.jpg)
+# <img src="./public/logo.jpg" width="48" height="48" align="center" /> StackAudit
 
 StackAudit is a professional developer-first tool designed to secure your local workspace. It provides automatic, offline-first auditing for secrets exposure, Docker container configurations, and vulnerable ports/sockets. With an interactive, web-native Terminal User Interface, StackAudit makes it easy to diagnose and automatically remediate security vulnerabilities in your local code repositories.
 
