@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StackAudit
+
+StackAudit is a professional developer-first tool designed to secure your local workspace. It provides automatic, offline-first auditing for secrets exposure, Docker container configurations, and vulnerable ports/sockets. With an interactive, web-native Terminal User Interface, StackAudit makes it easy to diagnose and automatically remediate security vulnerabilities in your local code repositories.
+
+## Key Capabilities
+
+*   **Secrets Exposure Scanning:** Detects API keys, private credentials, and database passwords in configuration files, deployment scripts, and code before they get pushed to remote environments.
+*   **Docker Container Auditing:** Checks active containers for configuration vulnerabilities, insecure privilege levels, and public database exposures.
+*   **Ports and Sockets Sweeping:** Scans open local ports and network interfaces for unauthenticated access vulnerabilities.
+*   **Interactive Web TUI:** Visualizes audit statuses, violation scores, and remediation steps in a responsive browser terminal emulator.
+
+---
+
+## Technical Stack
+
+*   **Framework:** Next.js with Turbopack compilation
+*   **Animations:** Framer Motion for high-fidelity interactive state transitions
+*   **Styling:** TailwindCSS with dynamic light and dark theme capabilities
+*   **Icons:** Lucide React
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+Ensure you have Node.js 18 or higher and npm installed on your system.
+
+### Installation
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/neutron420/Audit.git
+cd audit
+npm install
+```
+
+### Run the Development Server
+
+Start the local development server with Turbopack:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to interact with the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Compile a highly optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+This generates a fully optimized production bundle inside the `.next` directory.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Code Quality and Linting
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run ESLint to check for code compliance and quality standards:
 
-## Deploy on Vercel
+```bash
+npm run lint
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Workspace Structure
+
+*   `app/` - Application routing, layouts, and page views.
+*   `components/` - High-fidelity modular React components.
+    *   `ui/` - Reusable primitives including sliders, handwriting typography, and terminal components.
+    *   `testimonial.tsx` - Client reviews and performance feedback section.
+    *   `logo-cloud-3.tsx` - Continuous logo slider component.
+*   `lib/` - Shared styling rules and helper utilities.
+*   `public/` - Static assets including images and terminal sounds.
+
+---
+
+## License
+
+This project is licensed under the MIT License. Details are available in the LICENSE file.
