@@ -227,48 +227,28 @@ const logos = [
 	{
 		component: (
 			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
-				<svg className="h-4 md:h-4.5 w-auto text-zinc-900 fill-current" viewBox="0 0 180 180" fill="none">
-					<mask id="mask0_next" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180">
-						<circle cx="90" cy="90" r="90" fill="black"/>
-					</mask>
-					<g mask="url(#mask0_next)">
-						<circle cx="90" cy="90" r="90" fill="black"/>
-						<path d="M149.508 157.52L69.142 54H54v72h14.4V78.212l71.218 91.334a90.316 90.316 0 009.89-12.026z" fill="white"/>
-						<rect x="115.2" y="54" width="14.4" height="72" fill="white"/>
-					</g>
+				<svg className="h-5 w-auto text-zinc-800 fill-current" viewBox="0 0 24 24" strokeWidth="0">
+					<path d="M21.743 12.316a3.84 3.84 0 0 0-.17-.978 3.843 3.843 0 0 0-.583-.984c.143-.377.202-.782.172-1.187a3.81 3.81 0 0 0-.414-1.42 3.868 3.868 0 0 0-.847-1.146 3.856 3.856 0 0 0-1.144-.848 3.81 3.81 0 0 0-1.42-.414 3.86 3.86 0 0 0-2.167.41c-.37-.145-.765-.213-1.163-.2a3.832 3.832 0 0 0-1.41.385 3.836 3.836 0 0 0-1.142.846 3.835 3.835 0 0 0-.846 1.142 3.83 3.83 0 0 0-.385 1.41c-.398-.013-.793.055-1.163.2a3.854 3.854 0 0 0-2.167-.41 3.81 3.81 0 0 0-1.42.414 3.856 3.856 0 0 0-1.144.848c-.352.348-.636.756-.847 1.146-.245.45-.386.945-.414 1.42-.03.405.029.81.172 1.187-.245.295-.444.629-.583.984a3.84 3.84 0 0 0-.17.978c0 .484.09.962.268 1.41a3.87 3.87 0 0 0 .584.984c-.143.376-.202.78-.172 1.186.028.475.17.97.414 1.42.211.39.495.798.847 1.146.348.352.756.636 1.144.848.45.245.945.386 1.42.414.398.013.793-.055 1.163-.2a3.854 3.854 0 0 0 2.167.41c.475-.028.97-.17 1.42-.414a3.836 3.836 0 0 0 1.142-.846 3.835 3.835 0 0 0 .846-1.142c.145-.37.213-.765.2-1.163.37.145.765.213 1.163.2a3.854 3.854 0 0 0 2.167-.41c.475-.028.97-.17 1.42-.414a3.836 3.836 0 0 0 1.142-.846 3.835 3.835 0 0 0 .846-1.142c.145-.37.213-.765.2-1.163.37.145.765.213 1.163.2a3.854 3.854 0 0 0 2.167-.41c.475-.028.97-.17 1.42-.414a3.836 3.836 0 0 0 1.142-.846 3.835 3.835 0 0 0 .846-1.142c.145-.37.213-.765.2-1.163.37.145.765.213 1.163.2a3.854 3.854 0 0 0 2.167-.41c.475-.028.97-.17 1.42-.414a3.836 3.836 0 0 0 1.142-.846 3.835 3.835 0 0 0 .846-1.142c.145-.37.213-.765.2-1.163.37.145.765.213 1.163.2zm-11.666 4.31l-3.327-1.92v-3.84l3.327-1.92 3.327 1.92v3.84l-3.327 1.92z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					OpenAI
+				</span>
+			</div>
+		),
+		alt: "OpenAI Logo",
+	},
+	{
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-900">
+				<svg className="h-4.5 w-auto text-zinc-900 fill-current" viewBox="0 0 76 65">
+					<path d="M37.527 0L75.053 65H0L37.527 0Z"/>
 				</svg>
 				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-900">
-					Next.js
+					Vercel
 				</span>
 			</div>
 		),
-		alt: "Next.js Logo",
-	},
-	{
-		component: (
-			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
-				<svg className="h-4.5 md:h-5 w-auto text-sky-500 fill-current" viewBox="0 0 24 24">
-					<path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8 0.916 0.229 1.571 0.894 2.296 1.631C13.686 10.603 14.88 11.8 18 11.8c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-0.916-0.229-1.571-0.894-2.296-1.63C16.314 6.002 15.12 4.8 12.001 4.8zm-6 7c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8 0.916 0.229 1.571 0.894 2.296 1.63 1.189 1.206 2.383 2.41 5.503 2.41 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-0.916-0.229-1.571-0.894-2.296-1.63-1.189-1.206-2.383-2.41-5.503-2.41z"/>
-				</svg>
-				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
-					Tailwind CSS
-				</span>
-			</div>
-		),
-		alt: "Tailwind CSS Logo",
-	},
-	{
-		component: (
-			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
-				<svg className="h-4 md:h-4.5 w-auto text-blue-600 fill-current" viewBox="0 0 24 24">
-					<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
-				</svg>
-				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
-					TypeScript
-				</span>
-			</div>
-		),
-		alt: "TypeScript Logo",
+		alt: "Vercel Logo",
 	},
 	{
 		component: (
@@ -286,14 +266,40 @@ const logos = [
 	{
 		component: (
 			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
-				<svg className="h-4.5 md:h-5 w-auto text-zinc-800 fill-current" viewBox="0 0 24 24">
-					<path d="M0 0h12L6 6zM0 12h24L12 24zM24 0H12l6 6z"/>
-				</svg>
+				<div className="w-5 h-5 rounded-md bg-amber-700/10 border border-amber-700/20 flex items-center justify-center text-[11px] text-amber-800 font-serif font-black select-none leading-none shadow-xs">
+					C
+				</div>
 				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
-					Framer Motion
+					Claude AI
 				</span>
 			</div>
 		),
-		alt: "Framer Motion Logo",
+		alt: "Claude AI Logo",
+	},
+	{
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4.5 w-auto text-emerald-500 fill-current" viewBox="0 0 24 24">
+					<path d="M21.362 9.354H12 V.3a.3.3 0 0 0-.534-.187L1.312 13.067a.3.3 0 0 0 .227.48H12v9.054a.3.3 0 0 0 .534.187l10.154-12.954a.3.3 0 0 0-.226-.48z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					Supabase
+				</span>
+			</div>
+		),
+		alt: "Supabase Logo",
+	},
+	{
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4.5 w-auto text-zinc-800 fill-current" viewBox="0 0 24 24">
+					<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1-v-3c0-.55-.45-1-1-1H8v-2h2v2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					Turso
+				</span>
+			</div>
+		),
+		alt: "Turso Logo",
 	},
 ];
