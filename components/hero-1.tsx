@@ -203,19 +203,11 @@ const logos = [
 				<img 
 					src="/aceternity-ui.png" 
 					alt="Aceternity UI Logo" 
-					className="h-10 md:h-12 w-auto pointer-events-none select-none object-contain" 
+					className="h-9 md:h-11 w-auto pointer-events-none select-none object-contain" 
 				/>
 			</div>
 		),
 		alt: "Aceternity UI Logo",
-	},
-	{
-		src: "https://storage.efferd.com/logo/openai-wordmark.svg",
-		alt: "OpenAI Logo",
-	},
-	{
-		src: "https://storage.efferd.com/logo/turso-wordmark.svg",
-		alt: "Turso Logo",
 	},
 	{
 		component: (
@@ -223,9 +215,9 @@ const logos = [
 				<img 
 					src="/download.png" 
 					alt="Kokonut UI Logo" 
-					className="h-5.5 md:h-6.5 w-auto pointer-events-none object-contain" 
+					className="h-5 md:h-6 w-auto pointer-events-none object-contain" 
 				/>
-				<span className="font-sans font-bold text-[13px] md:text-[15px] tracking-tight text-zinc-800">
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
 					Kokonut UI
 				</span>
 			</div>
@@ -233,19 +225,75 @@ const logos = [
 		alt: "Kokonut UI Logo",
 	},
 	{
-		src: "https://storage.efferd.com/logo/vercel-wordmark.svg",
-		alt: "Vercel Logo",
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4 md:h-4.5 w-auto text-zinc-900 fill-current" viewBox="0 0 180 180" fill="none">
+					<mask id="mask0_next" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180">
+						<circle cx="90" cy="90" r="90" fill="black"/>
+					</mask>
+					<g mask="url(#mask0_next)">
+						<circle cx="90" cy="90" r="90" fill="black"/>
+						<path d="M149.508 157.52L69.142 54H54v72h14.4V78.212l71.218 91.334a90.316 90.316 0 009.89-12.026z" fill="white"/>
+						<rect x="115.2" y="54" width="14.4" height="72" fill="white"/>
+					</g>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-900">
+					Next.js
+				</span>
+			</div>
+		),
+		alt: "Next.js Logo",
 	},
 	{
-		src: "https://storage.efferd.com/logo/github-wordmark.svg",
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4.5 md:h-5 w-auto text-sky-500 fill-current" viewBox="0 0 24 24">
+					<path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8 0.916 0.229 1.571 0.894 2.296 1.631C13.686 10.603 14.88 11.8 18 11.8c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-0.916-0.229-1.571-0.894-2.296-1.63C16.314 6.002 15.12 4.8 12.001 4.8zm-6 7c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8 0.916 0.229 1.571 0.894 2.296 1.63 1.189 1.206 2.383 2.41 5.503 2.41 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-0.916-0.229-1.571-0.894-2.296-1.63-1.189-1.206-2.383-2.41-5.503-2.41z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					Tailwind CSS
+				</span>
+			</div>
+		),
+		alt: "Tailwind CSS Logo",
+	},
+	{
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4 md:h-4.5 w-auto text-blue-600 fill-current" viewBox="0 0 24 24">
+					<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					TypeScript
+				</span>
+			</div>
+		),
+		alt: "TypeScript Logo",
+	},
+	{
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4.5 md:h-5 w-auto text-zinc-800" fill="currentColor" viewBox="0 0 24 24">
+					<path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.197 22 16.44 22 12.017 22 6.484 17.522 2 12 2z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					GitHub
+				</span>
+			</div>
+		),
 		alt: "GitHub Logo",
 	},
 	{
-		src: "https://storage.efferd.com/logo/claude-wordmark.svg",
-		alt: "Claude AI Logo",
-	},
-	{
-		src: "https://storage.efferd.com/logo/clerk-wordmark.svg",
-		alt: "Clerk Logo",
+		component: (
+			<div className="flex items-center gap-1.5 select-none shrink-0 text-zinc-800">
+				<svg className="h-4.5 md:h-5 w-auto text-zinc-800 fill-current" viewBox="0 0 24 24">
+					<path d="M0 0h12L6 6zM0 12h24L12 24zM24 0H12l6 6z"/>
+				</svg>
+				<span className="font-sans font-bold text-[12px] md:text-[14px] tracking-tight text-zinc-800">
+					Framer Motion
+				</span>
+			</div>
+		),
+		alt: "Framer Motion Logo",
 	},
 ];
