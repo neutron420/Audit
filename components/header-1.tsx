@@ -113,9 +113,9 @@ export function Header() {
 				</div>
 				<Button
 					size="icon"
-					variant="outline"
+					variant="ghost"
 					onClick={() => setOpen(!open)}
-					className="md:hidden"
+					className="md:hidden size-9 hover:bg-zinc-100 active:scale-95 duration-100 border-0 text-zinc-600 rounded-lg flex items-center justify-center"
 					aria-expanded={open}
 					aria-controls="mobile-menu"
 					aria-label="Toggle menu"
@@ -123,68 +123,102 @@ export function Header() {
 					<MenuToggleIcon open={open} className="size-5" duration={300} />
 				</Button>
 			</nav>
-			<MobileMenu open={open} className="flex flex-col justify-between gap-2">
-				<div className="grid gap-y-2">
+			<MobileMenu open={open} className="flex flex-col justify-between gap-4">
+				<div className="grid gap-y-3">
 					{/* Documentation Mobile */}
 					<a 
-						className={cn(buttonVariants({ variant: 'ghost' }), 'justify-start text-zinc-600 hover:text-zinc-900 flex items-center gap-2 px-3 py-2 cursor-pointer')} 
+						className="flex items-center justify-between p-4 rounded-xl border border-zinc-100 bg-zinc-50/50 hover:bg-zinc-50 transition-all duration-200 cursor-pointer"
 						href="https://github.com/neutron420/StackAudit#readme"
 						target="_blank" 
 						rel="noopener noreferrer"
 					>
-						<svg className="size-4.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-							<path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+						<div className="flex items-center gap-3">
+							<div className="p-2 rounded-lg bg-zinc-100 text-zinc-600">
+								<svg className="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+									<path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+								</svg>
+							</div>
+							<div className="flex flex-col text-left">
+								<span className="text-sm font-semibold text-zinc-800">Documentation</span>
+								<span className="text-[11px] text-zinc-500">Read setup guides and usage</span>
+							</div>
+						</div>
+						<svg className="size-4 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+							<path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
 						</svg>
-						<span className="text-sm font-sans font-medium">Documentation</span>
 					</a>
 
 					{/* GitHub Mobile */}
 					<a 
-						className={cn(buttonVariants({ variant: 'ghost' }), 'justify-start text-zinc-600 hover:text-zinc-900 flex items-center gap-2 px-3 py-2 cursor-pointer')} 
+						className="flex items-center justify-between p-4 rounded-xl border border-zinc-100 bg-zinc-50/50 hover:bg-zinc-50 transition-all duration-200 cursor-pointer"
 						href="https://github.com/neutron420/StackAudit"
 						target="_blank" 
 						rel="noopener noreferrer"
 					>
-						<svg className="size-4.5 text-zinc-400" fill="currentColor" viewBox="0 0 24 24">
-							<path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.197 22 16.44 22 12.017 22 6.484 17.522 2 12 2z"/>
+						<div className="flex items-center gap-3">
+							<div className="p-2 rounded-lg bg-amber-50 text-amber-600 border border-amber-100">
+								<svg className="size-5" fill="currentColor" viewBox="0 0 24 24">
+									<path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.197 22 16.44 22 12.017 22 6.484 17.522 2 12 2z"/>
+								</svg>
+							</div>
+							<div className="flex flex-col text-left">
+								<div className="flex items-center gap-1.5">
+									<span className="text-sm font-semibold text-zinc-800">GitHub</span>
+									<span className="px-1.5 py-0.5 text-[9px] font-extrabold bg-amber-500/10 text-amber-600 border border-amber-500/20 rounded-full flex items-center gap-0.5 shadow-xs">
+										<svg className="size-2.5 fill-amber-500 stroke-amber-500" viewBox="0 0 24 24">
+											<path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+										</svg>
+										1.4k
+									</span>
+								</div>
+								<span className="text-[11px] text-zinc-500">Explore open source code</span>
+							</div>
+						</div>
+						<svg className="size-4 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+							<path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
 						</svg>
-						<span className="text-sm font-sans font-medium mr-1">GitHub</span>
-						<span className="px-1.5 py-0.5 text-[9px] font-extrabold bg-amber-500/10 text-amber-600 border border-amber-500/20 rounded-full flex items-center gap-0.5">
-							<svg className="size-2.5 fill-amber-500 stroke-amber-500" viewBox="0 0 24 24">
-								<path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
-							</svg>
-							1.4k
-						</span>
 					</a>
 
 					{/* NPM Mobile */}
 					<a 
-						className={cn(buttonVariants({ variant: 'ghost' }), 'justify-start text-zinc-600 hover:text-zinc-900 flex items-center gap-2 px-3 py-2 cursor-pointer')} 
+						className="flex items-center justify-between p-4 rounded-xl border border-zinc-100 bg-zinc-50/50 hover:bg-zinc-50 transition-all duration-200 cursor-pointer"
 						href="https://www.npmjs.com/package/@riteshkumar04/stack-audit"
 						target="_blank" 
 						rel="noopener noreferrer"
 					>
-						<svg className="size-4.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-							<path strokeLinecap="round" strokeLinejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+						<div className="flex items-center gap-3">
+							<div className="p-2 rounded-lg bg-rose-50 text-rose-600 border border-rose-100">
+								<svg className="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+									<path strokeLinecap="round" strokeLinejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+								</svg>
+							</div>
+							<div className="flex flex-col text-left">
+								<div className="flex items-center gap-1.5">
+									<span className="text-sm font-semibold text-zinc-800">NPM</span>
+									<span className="px-1.5 py-0.5 text-[9px] font-bold bg-rose-500/10 text-rose-600 border border-rose-500/20 rounded-full flex items-center shadow-xs">
+										1k+
+									</span>
+								</div>
+								<span className="text-[11px] text-zinc-500">Install via global npm command</span>
+							</div>
+						</div>
+						<svg className="size-4 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+							<path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
 						</svg>
-						<span className="text-sm font-sans font-medium mr-1">NPM</span>
-						<span className="px-1.5 py-0.5 text-[9px] font-bold bg-rose-500/10 text-rose-600 border border-rose-500/20 rounded-full flex items-center">
-							1k+
-						</span>
 					</a>
 				</div>
-				<div className="flex flex-col gap-2">
+				<div className="flex flex-col gap-2 mt-auto">
 					<Button 
-						className="w-full bg-blue-600 text-white hover:bg-blue-700 active:scale-98 cursor-pointer flex items-center justify-center gap-1.5 font-semibold shadow-sm"
+						className="w-full bg-blue-600 text-white hover:bg-blue-700 active:scale-98 cursor-pointer flex items-center justify-center gap-2 font-semibold shadow-md py-6 rounded-xl text-sm"
 						onClick={() => {
 							navigator.clipboard.writeText('npm install -g @riteshkumar04/stack-audit');
 							alert('Copied setup command to clipboard, bro!');
 						}}
 					>
-						<svg className="size-3.5 text-blue-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
+						<svg className="size-4 text-blue-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
 							<path strokeLinecap="round" strokeLinejoin="round" d="M8 9l3 3-3 3m5 0h3" />
 						</svg>
-						<span className="text-sm font-sans font-medium">Install CLI</span>
+						<span className="font-sans font-medium">Copy CLI Install Command</span>
 					</Button>
 				</div>
 			</MobileMenu>
@@ -203,15 +237,15 @@ function MobileMenu({ open, children, className, ...props }: MobileMenuProps) {
 		<div
 			id="mobile-menu"
 			className={cn(
-				'bg-background/95 supports-[backdrop-filter]:bg-background/50 backdrop-blur-lg',
-				'fixed top-14 right-0 bottom-0 left-0 z-40 flex flex-col overflow-hidden border-y md:hidden',
+				'bg-white/95 supports-[backdrop-filter]:bg-white/80 backdrop-blur-xl',
+				'fixed top-14 right-0 bottom-0 left-0 z-40 flex flex-col overflow-hidden border-t border-zinc-100 md:hidden',
 			)}
 		>
 			<div
 				data-slot={open ? 'open' : 'closed'}
 				className={cn(
-					'data-[slot=open]:animate-in data-[slot=open]:zoom-in-97 ease-out',
-					'size-full p-4',
+					'data-[slot=open]:animate-in data-[slot=open]:slide-in-from-top-4 duration-300 ease-out',
+					'size-full p-6 flex flex-col justify-between',
 					className,
 				)}
 				{...props}
