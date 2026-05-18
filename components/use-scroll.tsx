@@ -10,12 +10,9 @@ export function useScroll(threshold: number) {
 
 	React.useEffect(() => {
 		window.addEventListener('scroll', onScroll);
-		return () => window.removeEventListener('scroll', onScroll);
-	}, [onScroll]);
-
-	// also check on first load
-	React.useEffect(() => {
+		// eslint-disable-next-line react-hooks/set-state-in-effect
 		onScroll();
+		return () => window.removeEventListener('scroll', onScroll);
 	}, [onScroll]);
 
 	return scrolled;

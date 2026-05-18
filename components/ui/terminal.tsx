@@ -536,8 +536,7 @@ export interface TerminalProps {
   enableSound?: boolean;
 }
 
-export function Terminal({
-  children,
+function AnimatedTerminal({
   commands = ["npx shadcn@latest init"],
   outputs = {},
   username = "Manus-Macbook",
@@ -546,30 +545,9 @@ export function Terminal({
   delayBetweenCommands = 800,
   initialDelay = 500,
   enableSound = true,
-}: TerminalProps) {
+}: Omit<TerminalProps, "children">) {
   const containerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
-  
-  if (children) {
-    return (
-      <div
-        ref={containerRef}
-        className={cn(
-          "w-full bg-white border border-zinc-200 text-zinc-800 font-mono shadow-xl rounded-2xl p-6 md:p-8 text-left text-xs md:text-sm relative overflow-hidden",
-          className
-        )}
-      >
-        <div className="flex gap-1.5 items-center mb-6 shrink-0 select-none">
-          <span className="size-3 rounded-full bg-red-500/80" />
-          <span className="size-3 rounded-full bg-amber-500/80" />
-          <span className="size-3 rounded-full bg-emerald-500/80" />
-        </div>
-        <div className="space-y-2">
-          {children}
-        </div>
-      </div>
-    );
-  }
 
   const inView = useInView(containerRef);
   const { down, up } = useAudio(enableSound);
@@ -625,6 +603,7 @@ export function Terminal({
   useEffect(() => {
     if (phase !== "executing") return;
 
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLines((prev) => [...prev, { type: "command", content: currentCommand }]);
     setCurrentText("");
 
@@ -759,5 +738,50 @@ export function Terminal({
         </div>
       </div>
     </div>
+  );
+}
+
+export function Terminal({
+  children,
+  commands = ["npx shadcn@latest init"],
+  outputs = {},
+  username = "Manus-Macbook",
+  className,
+  typingSpeed = 50,
+  delayBetweenCommands = 800,
+  initialDelay = 500,
+  enableSound = true,
+}: TerminalProps) {
+  if (children) {
+    return (
+      <div
+        className={cn(
+          "w-full bg-white border border-zinc-200 text-zinc-800 font-mono shadow-xl rounded-2xl p-6 md:p-8 text-left text-xs md:text-sm relative overflow-hidden",
+          className
+        )}
+      >
+        <div className="flex gap-1.5 items-center mb-6 shrink-0 select-none">
+          <span className="size-3 rounded-full bg-red-500/80" />
+          <span className="size-3 rounded-full bg-amber-500/80" />
+          <span className="size-3 rounded-full bg-emerald-500/80" />
+        </div>
+        <div className="space-y-2">
+          {children}
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <AnimatedTerminal
+      commands={commands}
+      outputs={outputs}
+      username={username}
+      className={className}
+      typingSpeed={typingSpeed}
+      delayBetweenCommands={delayBetweenCommands}
+      initialDelay={initialDelay}
+      enableSound={enableSound}
+    />
   );
 }
