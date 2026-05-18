@@ -60,12 +60,12 @@ export function HeroSection() {
 						"group mx-auto flex w-fit items-center gap-3 rounded-full border border-zinc-200 bg-white px-3 py-1 shadow hover:border-blue-300 hover:text-blue-600 transition-colors duration-200",
 						"fade-in slide-in-from-bottom-10 animate-in fill-mode-backwards delay-500 duration-500 ease-out"
 					)}
-					href="https://github.com/neutron420/StackAudit/releases/tag/v1.0.8"
+					href="https://github.com/neutron420/StackAudit/releases/tag/v1.0.10"
 					target="_blank"
 					rel="noopener noreferrer"
 				>
 					<RocketIcon className="size-3 text-blue-500 group-hover:animate-bounce" />
-					<span className="text-xs font-sans">shipped v1.0.8 on NPM!</span>
+					<span className="text-xs font-sans">shipped v1.0.10 on NPM!</span>
 					<span className="block h-5 border-l border-zinc-200" />
 
 					<ArrowRightIcon className="size-3 duration-150 ease-out group-hover:translate-x-1" />
