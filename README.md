@@ -1,5 +1,7 @@
 # StackAudit
 
+![StackAudit Logo](./public/logo.jpg)
+
 StackAudit is a professional developer-first tool designed to secure your local workspace. It provides automatic, offline-first auditing for secrets exposure, Docker container configurations, and vulnerable ports/sockets. With an interactive, web-native Terminal User Interface, StackAudit makes it easy to diagnose and automatically remediate security vulnerabilities in your local code repositories.
 
 ## Key Capabilities
@@ -63,6 +65,29 @@ Run ESLint to check for code compliance and quality standards:
 ```bash
 npm run lint
 ```
+
+---
+
+## Development Workflow
+
+### Git Hooks (Husky)
+
+This project uses Husky to automatically run lint checks before commits are made. This helps maintain code quality and prevent syntax errors or formatting issues in the remote repository.
+
+To enable Husky after cloning:
+
+```bash
+npm run prepare
+```
+
+### GitHub Actions (Continuous Integration)
+
+A continuous integration (CI) workflow is configured at `.github/workflows/ci.yml`. On every push or pull request to the `main` branch, GitHub Actions automatically:
+
+1. Sets up the Node.js runtime environment.
+2. Installs workspace dependencies securely.
+3. Runs codebase linting checks (`npm run lint`).
+4. Verifies successful production-grade builds (`npm run build`).
 
 ---
 
